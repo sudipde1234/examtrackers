@@ -47,7 +47,7 @@ export default function Home() {
               Portal Live
             </span>
             <span className="inline-flex items-center px-3 py-1 rounded-full bg-gradient-to-r from-indigo-50 to-purple-50 border border-indigo-200 text-indigo-700 text-xs font-semibold">
-              Classes 5–12
+              Classes 1–12 , College & Others..
             </span>
           </div>
         </div>
