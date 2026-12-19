@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import React from 'react';
 
 export default function Home() {
@@ -79,12 +80,12 @@ export default function Home() {
 
           {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 mb-12">
-            <button
-              disabled
-              className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white font-semibold text-sm sm:text-base shadow-lg shadow-indigo-200 hover:shadow-xl hover:opacity-95 transition-all cursor-not-allowed"
+          <Link
+              href="/register"
+              className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white font-semibold text-sm sm:text-base shadow-lg shadow-indigo-200 hover:shadow-xl hover:opacity-95 transition-all text-center"
             >
-              Student Portal (Coming Soon)
-            </button>
+              Student Portal &rarr;
+            </Link>
             <button
               disabled
               className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-white text-indigo-700 font-semibold text-sm sm:text-base border-2 border-indigo-200 shadow-sm hover:bg-indigo-50 transition-all cursor-not-allowed"
