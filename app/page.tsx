@@ -155,7 +155,64 @@ export default function Home() {
               </p>
             </div>
           </div>
+{/* How It Works - 3 Step Strip */}
+          <div className="mt-12 sm:mt-14 bg-white/85 backdrop-blur rounded-2xl p-6 sm:p-8 border border-indigo-100/80 shadow-sm text-left">
+            <div className="text-center mb-6 sm:mb-8">
+              <span className="inline-block px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase tracking-wider mb-2">
+                Simple Process
+              </span>
+              <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
+                How It Works
+              </h2>
+            </div>
 
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {/* Step 1 */}
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 to-pink-500 text-white font-extrabold text-base flex items-center justify-center shrink-0 shadow-md shadow-orange-100">
+                  1
+                </div>
+                <div>
+                  <h3 className="text-base font-bold text-slate-900 mb-1">
+                    Enter Details / Sign In
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    Simple Roll Number and Class selection (5–12). No complicated email signup required.
+                  </p>
+                </div>
+              </div>
+
+              {/* Step 2 */}
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white font-extrabold text-base flex items-center justify-center shrink-0 shadow-md shadow-blue-100">
+                  2
+                </div>
+                <div>
+                  <h3 className="text-base font-bold text-slate-900 mb-1">
+                    Take the Test
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    Timed, mobile-friendly questions with automatic progress saving on every click.
+                  </p>
+                </div>
+              </div>
+
+              {/* Step 3 */}
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-500 text-white font-extrabold text-base flex items-center justify-center shrink-0 shadow-md shadow-emerald-100">
+                  3
+                </div>
+                <div>
+                  <h3 className="text-base font-bold text-slate-900 mb-1">
+                    Instant Scorecard
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    View immediate marks, grade badges, and clear explanations for every answer.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
           {/* Device Readiness Strip */}
           <div className="mt-10 inline-flex flex-wrap items-center justify-center gap-x-6 gap-y-2 px-5 py-3 rounded-2xl bg-white/80 border border-slate-200/80 text-xs sm:text-sm font-medium text-slate-600 shadow-sm">
             <span className="flex items-center gap-1.5">
