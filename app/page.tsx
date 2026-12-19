@@ -31,7 +31,7 @@ export default function Home() {
               </svg>
             </div>
             <div className="flex flex-col leading-tight">
-              <span className="text-lg sm:text-xl font-extrabold bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent">
+             <span className="text-lg sm:text-xl font-extrabold bg-gradient-to-r from-orange-500 via-pink-500 via-purple-600 to-orange-500 bg-clip-text text-transparent animate-text-shimmer">
                 Smart Learn Education
               </span>
               <span className="text-[11px] font-medium text-slate-500 tracking-wide">
