@@ -122,10 +122,11 @@ export default function RegisterPage() {
         'Enter a valid 10-digit mobile number starting with 6, 7, 8, or 9.';
     }
 
-    // Strict required email validation
-    if (!formData.email.trim()) {
-      newErrors.email = 'Email address is required.';
-    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(formData.email.trim())) {
+    // Optional email validation (checks format only if provided)
+    if (
+      formData.email.trim() &&
+      !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(formData.email.trim())
+    ) {
       newErrors.email = 'Please enter a valid email address (e.g., name@gmail.com).';
     }
 
@@ -498,8 +499,11 @@ export default function RegisterPage() {
 
                   <div>
                     <label className="block text-sm font-semibold text-slate-700 mb-1">
-                      Email Address <span className="text-rose-500">*</span>
-                    </label>
+                    Email Address{' '}
+                    <span className="text-xs font-normal text-slate-400">
+                      (Optional)
+                    </span>
+                  </label>
                     <input
                       type="email"
                       name="email"
