@@ -61,10 +61,12 @@ export default function Home() {
             <span>Welcome to the Official Assessment Platform</span>
           </div>
 
-          {/* Main Colorful Heading */}
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight mb-5">
-            Smart Learn Education &amp;{' '}
-            <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-500 bg-clip-text text-transparent">
+         {/* Main Colorful Heading */}
+          <h1 className="font-extrabold tracking-tight leading-tight mb-5">
+            <span className="block whitespace-nowrap text-[1.65rem] sm:text-5xl lg:text-6xl bg-gradient-to-r from-orange-500 via-pink-500 to-purple-600 bg-clip-text text-transparent pb-1">
+              Smart Learn Education
+            </span>
+            <span className="block text-xl sm:text-3xl lg:text-4xl bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500 bg-clip-text text-transparent mt-1 sm:mt-2">
               AI-Powered Student Assessment Portal
             </span>
           </h1>
